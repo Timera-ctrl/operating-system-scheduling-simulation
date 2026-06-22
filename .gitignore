@@ -1,0 +1,29 @@
+# Java build output
+bin/
+out/
+*.class
+*.jar
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Raw generated experiment data
+results/*_orders.csv
+results/all_orders_combined.csv
+results/invalid_timing_rows.csv
+results/patron_total_waiting_times.csv
+results/run_throughput.csv
+
+# Temporary files
+temp/
+tmp/
+*.log
